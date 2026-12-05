@@ -30,4 +30,8 @@ ria_venture/
     ├── Sound/                # 音效
     ├── Free_Magic/           # 魔法特效资源
     ├── Stylized_Rocks_Free/  # 风格化岩石资源
-    └── LevelPrototyping/     # 关卡原型资源
+    ├── LevelPrototyping/     # 关卡原型资源
+    └── test/                 # 测试资源
+```
+
+此外，`__ExternalActors__/` 与 `__ExternalObjects__/` 用于存放引擎管理的关卡外部对象数据，`Developers/` 与 `Collections/` 用于开发资源及资源集合管理。
